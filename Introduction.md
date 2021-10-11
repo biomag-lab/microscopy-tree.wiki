@@ -1,3 +1,0 @@
-Unbias is a web application intended to guide life scientists, biologists, bioimage analysts and staff scientists in the world of nucleus segmentation methods for various microscopy image modalities.
-
-We welcome any contribution from the community to improve, extend or update both our collection of single nucleus segmentation methods and microscopy image datasets. Please see [here](#how-to-submit-your-experience) on how to contribute. User documentation can be found [here](#how-to-use-the-site) or a quick intro in the readme (link). For more information about the microscopy image types [click here](https://github.com/biomag-lab/microscopy-tree#microscopy-tree-selector).
