@@ -51,5 +51,7 @@ Related to the intensity/texture of the nucleus.
 Fragmented intensities may be visible inside the nuclear boundaries due to e.g. experimental conditions. When using confocal microscopy, these are more prominent.
 
 ### Overlapping
+[[https://github.com/biomag-lab/microscopy-tree/blob/main/data/images/challenge_overlapping.png|alt=overlapping]]
+
 Related to the shape and intensity/texture of the nucleus.
 Often appearing in over-confluent cell cultures (as for the nuclei) and generally in cell cultures (as for the cytoplasms which are not our primary concern here), when an image region corresponds to multiple nuclei at the same time. In case of fluorescent labels, overlapping regions appear to show increased intensity.
